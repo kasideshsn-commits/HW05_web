@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+
+    }
+    .container img{
+      border-radius: 15%;
+      width:150px;
+      height:350px;
+    }
+    .lg {
+        font-size: 62px;
+        transition: all 0.3s;
+        &:hover {
+          transform: rotate(50deg) scale(1.2);
+        }
+      }
+    .lg1 {
+        font-size: 62px;
+        transition: all 0.3s;
+        &:hover {
+          transform: scale(1.2);
+        }
+      }
+    .page{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      margin: 20px;
+    }
+    .icon{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      font-size: 70px;
+    }
+    .red{
+      color: red;
+    }
+    .blue{
+      color: blue;
+    }
+    .green{
+      color: green;
+    }
+  </style>
+</head>
+<body>
+    <div class="page">
+      <i class="fa-brands fa-facebook icon blue lg"></i>
+      <i class="fa-brands fa-line icon green lg"></i>
+      <i class="fa-brands fa-discord icon red lg"></i>
+    </div>
+
+    <div class="container">
+      <img src="https://i.pravatar.cc/200?img=1" class="lg1">
+      <img src="https://i.pravatar.cc/200?img=2" class="lg1">
+      <img src="https://i.pravatar.cc/200?img=3" class="lg1">
+      <img src="https://i.pravatar.cc/200?img=4" class="lg1">
+      <img src="https://i.pravatar.cc/200?img=5" class="lg1">
+    </div>
+
+    <div class="page">
+      <i class="fa-brands fa-figma icon blue lg"></i>
+      <i class="fa-brands fa-youtube icon red lg"></i>
+      <i class="fa-brands fa-apple icon green lg"></i>
+    </div>
+
+</body>
+</html>

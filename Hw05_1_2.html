@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* From Uiverse.io by cssbuttons-io */
+      .button {
+        display: inline-block;
+        padding: 12px 24px;
+        border: 1px solid #4f4f4f;
+        border-radius: 4px;
+        transition: all 0.2s ease-in;
+        position: relative;
+        overflow: hidden;
+        font-size: 19px;
+        cursor: pointer;
+        color: black;
+        z-index: 1;
+      }
+
+      .button:before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%) scaleY(1) scaleX(1.25);
+        top: 100%;
+        width: 140%;
+        height: 180%;
+        background-color: rgba(0, 0, 0, 0.05);
+        border-radius: 50%;
+        display: block;
+        transition: all 0.5s 0.1s cubic-bezier(0.55, 0, 0.1, 1);
+        z-index: -1;
+      }
+
+      .button:after {
+        content: "";
+        position: absolute;
+        left: 55%;
+        transform: translateX(-50%) scaleY(1) scaleX(1.45);
+        top: 180%;
+        width: 160%;
+        height: 190%;
+        background-color: #39bda7;
+        border-radius: 50%;
+        display: block;
+        transition: all 0.5s 0.1s cubic-bezier(0.55, 0, 0.1, 1);
+        z-index: -1;
+      }
+
+      .button:hover {
+        color: #ffffff;
+        border: 1px solid #39bda7;
+      }
+
+      .button:hover:before {
+        top: -35%;
+        background-color: #39bda7;
+        transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+      }
+
+      .button:hover:after {
+        top: -45%;
+        background-color: #39bda7;
+        transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+      }
+      /* From Uiverse.io by PriyanshuGupta28 */
+      .rating {
+        display: inline-block;
+      }
+
+      .rating input {
+        display: none;
+      }
+
+      .rating label {
+        float: right;
+        cursor: pointer;
+        color: #ccc;
+        transition: color 0.3s;
+      }
+
+      .rating label:before {
+        content: "\2605";
+        font-size: 30px;
+      }
+
+      .rating input:checked ~ label,
+      .rating label:hover,
+      .rating label:hover ~ label {
+        color: #6f00ff;
+        transition: color 0.3s;
+      }
+      /* From Uiverse.io by VijinV */
+      .inputbox {
+        position: relative;
+        width: 196px;
+      }
+
+      .inputbox input {
+        position: relative;
+        width: 100%;
+        padding: 20px 10px 10px;
+        background: transparent;
+        outline: none;
+        box-shadow: none;
+        border: none;
+        color: #23242a;
+        font-size: 1em;
+        letter-spacing: 0.05em;
+        transition: 0.5s;
+        z-index: 10;
+      }
+
+      .inputbox span {
+        position: absolute;
+        left: 0;
+        padding: 20px 10px 10px;
+        font-size: 1em;
+        color: #8f8f8f;
+        letter-spacing: 00.05em;
+        transition: 0.5s;
+        pointer-events: none;
+      }
+
+      .inputbox input:valid ~ span,
+      .inputbox input:focus ~ span {
+        color: whitesmoke;
+        transform: translateX(-10px) translateY(-34px);
+        font-size: 0, 75em;
+      }
+
+      .inputbox i {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 2px;
+        background: #45f3ff;
+        border-radius: 4px;
+        transition: 0.5s;
+        pointer-events: none;
+        z-index: 9;
+      }
+
+      .inputbox input:valid ~ i,
+      .inputbox input:focus ~ i {
+        height: 44px;
+      }
+
+    </style>
+  </head>
+  <body>
+    <button class="button">touch Here</button>
+
+    <div class="rating">
+      <input type="radio" value="5" name="rating" id="star5" />
+      <label for="star5"></label>
+      <input type="radio" value="4" name="rating" id="star4" />
+      <label for="star4"></label>
+      <input type="radio" value="3" name="rating" id="star3" />
+      <label for="star3"></label>
+      <input type="radio" value="2" name="rating" id="star2" />
+      <label for="star2"></label>
+      <input type="radio" value="1" name="rating" id="star1" />
+      <label for="star1"></label>
+    </div>
+
+    <div class="inputbox">
+        <span>Username</span>
+        <input type="text" required="required">
+        <i></i>
+    </div>
+  </body>
+</html>

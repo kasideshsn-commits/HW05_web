@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Krub:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      .krub-extralight {
+        font-family: "Krub", sans-serif;
+        font-weight: 200;
+        font-style: normal;
+      }
+
+      .krub-light {
+        font-family: "Krub", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+      }
+
+      .krub-regular {
+        font-family: "Krub", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+
+      .krub-medium {
+        font-family: "Krub", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+      }
+
+      .krub-semibold {
+        font-family: "Krub", sans-serif;
+        font-weight: 600;
+        font-style: normal;
+      }
+
+      .krub-bold {
+        font-family: "Krub", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      .krub-extralight-italic {
+        font-family: "Krub", sans-serif;
+        font-weight: 200;
+        font-style: italic;
+      }
+
+      .krub-light-italic {
+        font-family: "Krub", sans-serif;
+        font-weight: 300;
+        font-style: italic;
+      }
+
+      .krub-regular-italic {
+        font-family: "Krub", sans-serif;
+        font-weight: 400;
+        font-style: italic;
+      }
+
+      .krub-medium-italic {
+        font-family: "Krub", sans-serif;
+        font-weight: 500;
+        font-style: italic;
+      }
+
+      .krub-semibold-italic {
+        font-family: "Krub", sans-serif;
+        font-weight: 600;
+        font-style: italic;
+      }
+
+      .krub-bold-italic {
+        font-family: "Krub", sans-serif;
+        font-weight: 700;
+        font-style: italic;
+      }
+      .container {
+        display: flex;
+        width: 100%;
+        height: 100vh;
+      }
+      .area-a {
+        width: 200px;
+        height: 100%;
+        background:whitesmoke;
+      }
+      .a{
+        font-size: 9px;
+        gap:20px;
+        text-align:center;
+        
+
+      }
+        .area-b{
+            flex:1;
+            width: 400px;
+            background:url("./icon/Plane-Taking-Off--Streamline-Brooklyn.png") center top / auto 230px no-repeat;
+            padding-top:215px;      
+            height:auto;             
+            display:block;
+            text-align:center;
+        }
+        .area-b h1{ margin:0 0 16px; }
+        
+      
+      
+      
+      .area-c{
+        width: 200px;
+        height: 100%;
+        background:whitesmoke;
+      }
+      body{
+        margin:0;
+        font-family:"Krub",sans-serif;
+        font-size:16px;
+               
+       }
+       .map{
+        width: 350px;
+        height: 250px;
+        margin-left: auto;
+        border-radius: 30px;
+        overflow: hidden;
+       }
+    .container{                 
+        max-width: 100%;
+        min-height: 100vh;
+        display:flex;
+        margin:0 auto;
+        text-align:center;
+    }
+    .box{
+        width: 200px;
+        min-height: 250px;
+        border-radius: 20px;
+        border: 1px solid #ccc;
+        overflow: hidden;
+        background: #fff;
+        text-align: left;
+        box-sizing: border-box;
+    }
+    .box img{
+        display:block;
+        width:100%;
+        height:140px;
+        object-fit:cover;
+    }
+    .box-content{
+        padding:10px 12px;
+    }
+    .box h2{
+        margin:0 0 6px;
+        font-size:18px;
+    }
+    .box p{
+        margin:0;
+        font-size:14px;
+        line-height:1.5;
+    }
+    box.i
+h1{ text-align:center; }
+.shortcuts{                 
+  display:flex;
+  justify-content:center;
+  gap:30px;
+}
+/* From Uiverse.io by alexruix */ 
+.input {
+  max-width: 190px;
+  background-color: #f5f5f5;
+  color: #242424;
+  padding: .15rem .5rem;
+  min-height: 40px;
+  border-radius: 4px;
+  outline: none;
+  border: none;
+  line-height: 1.15;
+  box-shadow: 0px 10px 20px -18px;
+}
+
+input:focus {
+  border-bottom: 2px solid #5b5fc7;
+  border-radius: 4px 4px 2px 2px;
+}
+
+input:hover {
+  outline: 1px solid lightgrey;
+}
+    .lg {
+        font-size: 23px;
+        transition: all 0.3s;
+        &:hover {
+          transform: rotate(20deg) scale(1.2);
+        }
+      }
+      .lg1 {
+        font-size: 32px;
+        transition: all 0.3s;
+        &:hover {
+          transform:  scale(1.2);
+        }
+      }
+      .row{
+       display:flex;
+       flex-wrap:wrap;
+       justify-content:center;
+       gap:10px;
+       align-items:stretch; 
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="area-a"></div>
+      <div class="area-b">
+        
+        <h1 class="lg1">การเดินทาง</h1>
+        
+<input class="input" name="text" placeholder="Search..." type="search"><br><br>
+        <div class="shortcuts">
+            <div class="shortcut"><i class="fa-solid fa-magnifying-glass-location lg" font-size="24px"></i><br>
+                <span>สำรวจ</span></div>
+            <div class="shortcut"><i class="fa-solid fa-plane-departure lg" font-size="24px"></i><br>
+                <span>เที่ยวบิน</span></div>
+            <div class="shortcut"><i class="fa-solid fa-hotel lg" font-size="24px"></i><br>
+                <span>โรงแรม</span></div>
+            <div class="shortcut"><i class="fa-solid fa-house-chimney lg" font-size="24px"></i><br>
+                <span>ที่พักให้เช่า</span></div>
+        </div>
+        <div class="row">
+            <div class="box lg1">
+                <img src="./img/หาดไล่เรย.png" alt="ชายหาดและน้ำทะเลสีฟ้าใส">
+                <div class="box-content">
+                    <h2>หาดไร่เลย์</h2>
+                    <p>พักผ่อนริมทะเล ชมวิวภูเขาหินปูนและน้ำทะเลสีฟ้าใส</p>
+                </div>
+            </div>
+            <div class="box lg1">
+                <img src="./img/ถ่ำมรกต.png" alt="ถ้ำมรกตและชายหาด">
+                <div class="box-content">
+                    <h2>ถ้ำมรกต</h2>
+                    <p>สัมผัสบรรยากาศธรรมชาติและชายหาดที่ซ่อนอยู่ในถ้ำ</p>
+                </div>
+            </div>
+            <div class="box lg1">
+                <img src="./img/ถำ.png" alt="เรือหางยาวริมชายหาด">
+                <div class="box-content">
+                    <h2>เที่ยวทะเลกระบี่</h2>
+                    <p>ออกเดินทางด้วยเรือหางยาว แล้วเพลิดเพลินกับวิวทะเล</p>
+                </div>
+            </div>
+        
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d17446.783681938796!2d103.27747544002091!3d16.196658868587285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sth!2sth!4v1796107302391!5m2!1sth!2sth" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </div><br><br>
+        <div class="a">
+            <a href="https://facebook.com" target="_blank">เกี่ยวกับ</a>
+            <a href="https://github.com" target="_blank">ความเป็นส่วนตัว</a>
+            <a href="https://twitter.com" target="_blank">ข้อกำหนด</a>
+            <a href="https://youtube.com" target="_blank">ความคิดเห็น</a>
+            <a href="https://line.me" target="_blank">ศุนย์ช่วยเหลือ</a>
+        </div>
+    </div>
+      <div class="area-c"></div>
+    
+    
+  </body>
+</html>

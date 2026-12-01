@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="" />
+
+    <style>
+      .text-shadow {
+        font-size: 75px;
+        color: green;
+        text-shadow: 4px 4px 4px gray;
+      }
+      .tracking-out-contract {
+        -webkit-animation: tracking-out-contract 0.7s
+          cubic-bezier(0.55, 0.085, 0.68, 0.53) both;
+        animation: tracking-out-contract 0.7s
+          cubic-bezier(0.55, 0.085, 0.68, 0.53) both;
+      }
+
+      @-webkit-keyframes tracking-out-contract {
+        0% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 1;
+        }
+        100% {
+          letter-spacing: -0.5em;
+          opacity: 0;
+        }
+      }
+      @keyframes tracking-out-contract {
+        0% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 1;
+        }
+        100% {
+          letter-spacing: -0.5em;
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1 class="text-shadow tracking-out-contract">วิทยาการคอมพิวเตอร์</h1>
+  </body>
+</html>
